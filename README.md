@@ -1,8 +1,6 @@
 # cpp_voor_jonge_tieners
 
-Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
----|---
-`master`|[![Build Status](https://travis-ci.org/richelbilderbeek/cpp_voor_jonge_tieners.svg?branch=master)](https://travis-ci.org/richelbilderbeek/cpp_voor_jonge_tieners)
+Website: [https://richelbilderbeek.github.io/cpp_voor_jonge_tieners/](https://richelbilderbeek.github.io/cpp_voor_jonge_tieners/)
 
 C++ voor jonge tieners.
 
